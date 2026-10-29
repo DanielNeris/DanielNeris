@@ -2,9 +2,13 @@
 
 **Senior Backend Engineer** · Node.js, TypeScript · Distributed Systems & P2P · Fintech & Web3
 
-I build production backends in Node.js and TypeScript for fintech, banking and Web3. I co-founded Zuvia, the platform behind Brazil's first real estate tokenization on B3 infrastructure, with R$300M+ in transaction volume and 8,000+ investors. Now I'm focused on privacy-first, decentralized, peer-to-peer software on the Holepunch/Pear stack.
+I build production backends in Node.js and TypeScript for fintech, banking and Web3. I co-founded Zuvia, the platform behind Brazil's first real estate tokenization on B3 infrastructure, with R$300M+ in transaction volume and 8,000+ investors. Now I'm focused on privacy-first, decentralized, peer-to-peer software on the Holepunch/Pear stack, which I build under [Ciranda](https://ciranda.dev).
 
 Dubai, UAE · [danielneris.com](https://danielneris.com) · [LinkedIn](https://www.linkedin.com/in/danielneris) · [CV](https://danielneris.com/daniel-neris-cv.pdf)
+
+## Building
+
+- **[Capy](https://capy.ciranda.dev)**, by [Ciranda](https://ciranda.dev): private meeting rooms that replicate directly between participants on Pear. Voice and video calls, chat and files, then a speaker-labelled transcript, minutes and speaking insights written by on-device AI (QVAC). No accounts, and no server can read a room. In beta for macOS, Windows and Linux.
 
 ## Open source
 
@@ -25,7 +29,7 @@ Dubai, UAE · [danielneris.com](https://danielneris.com) · [LinkedIn](https://w
 - **Architecture:** system design, domain-driven design, microservices, event-driven architecture, event sourcing, CQRS
 - **Backend:** Node.js, TypeScript, Go, NestJS, Express
 - **Distributed systems:** transactional outbox, saga, idempotency, circuit breakers, retries with backoff, dead-letter queues, rate limiting
-- **P2P:** Holepunch/Pear, Hypercore, Hyperdrive, Hyperbee, Autobase, Protomux, UDP
+- **P2P:** Holepunch/Pear, Bare, Hypercore, Hyperdrive, Hyperbee, Autobase, Hyperswarm, Protomux, QVAC, UDP
 - **Data & messaging:** PostgreSQL, Kafka, BullMQ, Redis, MongoDB, OpenSearch
 - **Cloud:** AWS (EC2, S3, Lambda, ECS, SQS, SNS, EventBridge, API Gateway, IAM, VPC), serverless, Docker, CI/CD
 - **Security:** OAuth2, JWT
