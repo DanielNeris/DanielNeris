@@ -4,7 +4,7 @@
 
 I build production backends in Node.js and TypeScript for fintech, banking and Web3. I co-founded Zuvia, the platform behind Brazil's first real estate tokenization on B3 infrastructure, with R$300M+ in transaction volume and 8,000+ investors. Now I'm focused on privacy-first, decentralized, peer-to-peer software on the Holepunch/Pear stack, which I build under [Ciranda](https://ciranda.dev).
 
-Dubai, UAE · [danielneris.com](https://danielneris.com) · [LinkedIn](https://www.linkedin.com/in/danielneris) · [CV](https://danielneris.com/daniel-neris-cv.pdf)
+Dubai, UAE · [danielneris.dev](https://danielneris.dev) · [LinkedIn](https://www.linkedin.com/in/danielneris) · [CV](https://danielneris.com/daniel-neris-cv.pdf)
 
 ## Building
 
