@@ -22,7 +22,6 @@ Three products at [Ciranda](https://ciranda.dev), all in beta:
 
 ## Experience
 
-- **Founder & Software Engineer**, [Ciranda](https://ciranda.dev) (2026 to now): Kolo, Capy and Myna, peer-to-peer software in Go and on Pear, all in beta.
 - **Senior Software Engineer**, Nova Information Technology, Dubai (2025 to now): KYC and compliance APIs in Node.js and TypeScript behind 20K+ identity verifications.
 - **Principal Software Engineer & Co-founder**, Zuvia (2022 to 2025): tokenization platform built on event-driven microservices, PostgreSQL, Solidity contracts and multisig wallets.
 - **Senior Software Engineer (Contract)**, SHSquads (2024 to 2025): backend systems for 5 fintech clients, products with 100K+ users.
