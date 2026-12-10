@@ -4,11 +4,15 @@
 
 I build production backends in Node.js and TypeScript for fintech, banking and Web3. I co-founded Zuvia, the platform behind Brazil's first real estate tokenization on B3 infrastructure, with R$300M+ in transaction volume and 8,000+ investors. Now I'm focused on privacy-first, decentralized, peer-to-peer software on the Holepunch/Pear stack, which I build under [Ciranda](https://ciranda.dev).
 
-Dubai, UAE · [danielneris.dev](https://danielneris.dev) · [LinkedIn](https://www.linkedin.com/in/danielneris) · [CV](https://danielneris.com/daniel-neris-cv.pdf)
+Dubai, UAE · [danielneris.dev](https://danielneris.dev) · [LinkedIn](https://www.linkedin.com/in/danielneris) · [CV](https://danielneris.dev/daniel-neris-cv.pdf)
 
 ## Building
 
-- **[Capy](https://capy.ciranda.dev)**, by [Ciranda](https://ciranda.dev): private meeting rooms that replicate directly between participants on Pear. Voice and video calls, chat and files, then a speaker-labelled transcript, minutes and speaking insights written by on-device AI (QVAC). No accounts, and no server can read a room. In beta for macOS, Windows and Linux.
+Three products at [Ciranda](https://ciranda.dev), all in beta:
+
+- **[Kolo](https://kolo.ciranda.dev)** (beta): a peer-to-peer stack in Go. Peers find each other through a DHT, connect directly over an encrypted channel and keep a signed log, with no server in between. Optional relay and bootstrap node that you run yourself.
+- **[Capy](https://capy.ciranda.dev)** (beta): private meeting rooms that replicate directly between participants on Pear. Voice and video calls, chat and files, then a speaker-labelled transcript, minutes and speaking insights written by on-device AI (QVAC). No accounts, and no server can read a room. For macOS, Windows and Linux.
+- **[Myna](https://myna.ciranda.dev)** (beta): a desktop app in Go that posts one video to YouTube, TikTok, Instagram, Facebook, LinkedIn, Bluesky and X, each account at its own time. Devices sync peer to peer over Kolo, and an MCP server lets AI agents do the posting. Open source (AGPL-3.0).
 
 ## Open source
 
@@ -18,6 +22,7 @@ Dubai, UAE · [danielneris.dev](https://danielneris.dev) · [LinkedIn](https://w
 
 ## Experience
 
+- **Founder & Software Engineer**, [Ciranda](https://ciranda.dev) (2026 to now): Kolo, Capy and Myna, peer-to-peer software in Go and on Pear, all in beta.
 - **Senior Software Engineer**, Nova Information Technology, Dubai (2025 to now): KYC and compliance APIs in Node.js and TypeScript behind 20K+ identity verifications.
 - **Principal Software Engineer & Co-founder**, Zuvia (2022 to 2025): tokenization platform built on event-driven microservices, PostgreSQL, Solidity contracts and multisig wallets.
 - **Senior Software Engineer (Contract)**, SHSquads (2024 to 2025): backend systems for 5 fintech clients, products with 100K+ users.
